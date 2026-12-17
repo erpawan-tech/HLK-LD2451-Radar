@@ -97,3 +97,7 @@ usb-variant/index.html        USB dashboard (Web Serial)
 usb-variant/ld2451_usb_first_upload.zip   first upload of the USB variant, kept for reference
 docs/                         technical documentation (PDF) and screenshots
 ```
+
+## License
+
+[MIT](LICENSE) (c) 2026 Pawan Singh.
